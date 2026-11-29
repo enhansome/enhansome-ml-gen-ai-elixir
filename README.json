@@ -19,7 +19,7 @@
             "open_issues": 6,
             "owner": "elixir-nx",
             "repo": "nx",
-            "stars": 2922,
+            "stars": 2921,
             "topics": [
               "elixir",
               "gpu",
@@ -48,7 +48,7 @@
             "open_issues": 53,
             "owner": "elixir-explorer",
             "repo": "explorer",
-            "stars": 1297,
+            "stars": 1296,
             "topics": [
               "data-science",
               "dataframes",
@@ -235,8 +235,8 @@
                 "id": 461248297,
                 "language": "Elixir",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T19:17:04Z",
-                "open_issues": 10,
+                "last_commit": "2026-11-29T08:32:52Z",
+                "open_issues": 12,
                 "owner": "elixir-nx",
                 "repo": "scholar",
                 "stars": 500,
@@ -398,7 +398,7 @@
                 "open_issues": 34,
                 "owner": "elixir-nx",
                 "repo": "axon",
-                "stars": 1698,
+                "stars": 1697,
                 "topics": [
                   "deep-learning",
                   "elixir",
@@ -425,7 +425,7 @@
                 "open_issues": 33,
                 "owner": "elixir-nx",
                 "repo": "bumblebee",
-                "stars": 1677,
+                "stars": 1676,
                 "topics": [
                   "axon",
                   "elixir",
@@ -802,11 +802,11 @@
                 "id": 925434317,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-28T22:19:52Z",
-                "open_issues": 41,
+                "last_commit": "2026-11-29T22:26:23Z",
+                "open_issues": 11,
                 "owner": "xberg-io",
                 "repo": "xberg",
-                "stars": 9627,
+                "stars": 9631,
                 "topics": [
                   "bun",
                   "csharp",
@@ -848,7 +848,7 @@
                 "open_issues": 41,
                 "owner": "thmsmlr",
                 "repo": "instructor_ex",
-                "stars": 785,
+                "stars": 784,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:26:10.509Z"
@@ -865,11 +865,11 @@
                 "id": 1051339863,
                 "language": "Elixir",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T13:45:17Z",
-                "open_issues": 0,
+                "last_commit": "2026-11-29T19:43:06Z",
+                "open_issues": 4,
                 "owner": "agentjido",
                 "repo": "req_llm",
-                "stars": 611,
+                "stars": 613,
                 "topics": [
                   "ai",
                   "ai-providers",
@@ -1061,7 +1061,7 @@
                 "language": "Elixir",
                 "license": "MIT",
                 "last_commit": "2026-09-28T21:41:21Z",
-                "open_issues": 11,
+                "open_issues": 13,
                 "owner": "elixir-ai-tools",
                 "repo": "just_bash",
                 "stars": 118,
@@ -1645,7 +1645,7 @@
                 "open_issues": 0,
                 "owner": "agentjido",
                 "repo": "jido",
-                "stars": 1926,
+                "stars": 1925,
                 "topics": [
                   "agent-framework",
                   "ai-agents",
@@ -1672,11 +1672,11 @@
                 "id": 665653661,
                 "language": "Elixir",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T16:36:25Z",
-                "open_issues": 24,
+                "last_commit": "2026-11-29T15:53:14Z",
+                "open_issues": 23,
                 "owner": "brainlid",
                 "repo": "langchain",
-                "stars": 1217,
+                "stars": 1219,
                 "topics": [
                   "ai",
                   "anthropic",
@@ -2041,7 +2041,7 @@
                 "open_issues": 0,
                 "owner": "openai",
                 "repo": "symphony",
-                "stars": 28189,
+                "stars": 28211,
                 "topics": []
               },
               "first_seen": "2026-09-16T19:23:34.495Z"
@@ -2104,7 +2104,7 @@
                 "open_issues": 0,
                 "owner": "georgeguimaraes",
                 "repo": "elixir-agent-tools",
-                "stars": 192,
+                "stars": 191,
                 "topics": [
                   "claude-code",
                   "claude-code-plugin",
@@ -2135,7 +2135,7 @@
                 "open_issues": 0,
                 "owner": "georgeguimaraes",
                 "repo": "elixir-agent-tools",
-                "stars": 192,
+                "stars": 191,
                 "topics": [
                   "claude-code",
                   "claude-code-plugin",
@@ -2166,7 +2166,7 @@
                 "open_issues": 11,
                 "owner": "zoedsoupe",
                 "repo": "anubis-mcp",
-                "stars": 185,
+                "stars": 186,
                 "topics": [
                   "elixir",
                   "mcp",
@@ -2191,7 +2191,7 @@
                 "open_issues": 4,
                 "owner": "elixir-vibe",
                 "repo": "ex_slop",
-                "stars": 178,
+                "stars": 177,
                 "topics": [
                   "ai-code",
                   "anti-patterns",
@@ -2259,10 +2259,10 @@
                 "language": "Elixir",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-28T14:00:39Z",
-                "open_issues": 0,
+                "open_issues": 4,
                 "owner": "agentjido",
                 "repo": "llmdb",
-                "stars": 66,
+                "stars": 67,
                 "topics": [
                   "ai",
                   "elixir",
@@ -2290,7 +2290,7 @@
                 "open_issues": 6,
                 "owner": "ash-project",
                 "repo": "evals",
-                "stars": 51,
+                "stars": 52,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:26:10.509Z"
@@ -2358,11 +2358,11 @@
                 "id": 989917799,
                 "language": "Elixir",
                 "license": "MIT",
-                "last_commit": "2026-11-28T21:30:45Z",
+                "last_commit": "2026-11-29T00:21:01Z",
                 "open_issues": 0,
                 "owner": "trust-arbor",
                 "repo": "arbor_mcp",
-                "stars": 33,
+                "stars": 34,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:26:10.509Z"
@@ -2523,7 +2523,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:23:46.168Z",
+    "last_updated": "2026-11-29T22:30:06.653Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Machine Learning libraries and resources for the Elixir programming language. ",
